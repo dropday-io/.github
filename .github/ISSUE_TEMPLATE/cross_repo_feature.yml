@@ -25,7 +25,7 @@ body:
     id: repos
     attributes:
       label: Repos
-      description: Each repo you tick gets its own sub-issue.
+      description: Which repos should be at least considered
       options:
         - label: Platform
         - label: WooCommerce
@@ -46,22 +46,18 @@ body:
   - type: textarea
     id: compatibility
     attributes:
-      label: Older versions
+      label: Outdated versions
       description: What happens in shops that have not updated their plugin yet?
-    validations:
-      required: true
   - type: textarea
     id: done
     attributes:
-      label: Done when
+      label: Acceptance criteria
       description: What a test across the repos has to prove, per integration.
       placeholder: "- [ ] An order with a note in WooCommerce shows that note in Dropday."
-    validations:
-      required: true
   - type: textarea
     id: context
     attributes:
-      label: Add more context
+      label: Context
       description: Scope, links, or notes (optional).
     validations:
       required: false
