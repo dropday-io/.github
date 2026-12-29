@@ -36,13 +36,12 @@ body:
         - label: Wix
         - label: API documentation
   - type: textarea
-    id: contract
+    id: context
     attributes:
-      label: API contract
-      description: What the platform and the integrations agree on. Endpoint, fields, types, limits and errors.
-      placeholder: "POST /api/v1/... with an example request and response."
+      label: Context
+      description: Scope, links, or notes (optional).
     validations:
-      required: true
+      required: false
   - type: textarea
     id: compatibility
     attributes:
@@ -54,10 +53,3 @@ body:
       label: Acceptance criteria
       description: What a test across the repos has to prove, per integration.
       placeholder: "- [ ] An order with a note in WooCommerce shows that note in Dropday."
-  - type: textarea
-    id: context
-    attributes:
-      label: Context
-      description: Scope, links, or notes (optional).
-    validations:
-      required: false
