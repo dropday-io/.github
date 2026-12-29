@@ -1,0 +1,67 @@
+name: Cross-repo feature
+description: For the Dropday team. A feature that needs work in more than one repo.
+labels: ["feature"]
+body:
+  - type: textarea
+    id: user-story
+    attributes:
+      label: User story
+      description: Keep it simple and focused.
+      placeholder: "As a [role], I want [capability] so that [benefit]."
+    validations:
+      required: true
+  - type: dropdown
+    id: impact
+    attributes:
+      label: Impact
+      description: How much will this help the project moving forward?
+      options:
+        - High
+        - Medium
+        - Low
+    validations:
+      required: true
+  - type: checkboxes
+    id: repos
+    attributes:
+      label: Repos
+      description: Each repo you tick gets its own sub-issue.
+      options:
+        - label: Platform
+        - label: WooCommerce
+        - label: PrestaShop
+        - label: Magento
+        - label: Shopware
+        - label: Shopify
+        - label: Wix
+        - label: API documentation
+  - type: textarea
+    id: contract
+    attributes:
+      label: API contract
+      description: What the platform and the integrations agree on. Endpoint, fields, types, limits and errors.
+      placeholder: "POST /api/v1/... with an example request and response."
+    validations:
+      required: true
+  - type: textarea
+    id: compatibility
+    attributes:
+      label: Older versions
+      description: What happens in shops that have not updated their plugin yet?
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: Done when
+      description: What a test across the repos has to prove, per integration.
+      placeholder: "- [ ] An order with a note in WooCommerce shows that note in Dropday."
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Add more context
+      description: Scope, links, or notes (optional).
+    validations:
+      required: false
